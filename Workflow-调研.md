@@ -1,4 +1,6 @@
-# Workflow
+> sync to <http://agroup.baidu.com/voyager/md/article/400603>
+
+# Workflow 调研
 
 workflow 有两层含义，一种叫做工作流（pipeline），还有一种可以叫做审批流（Process Management）。
 
