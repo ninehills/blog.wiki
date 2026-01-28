@@ -7,7 +7,7 @@
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code 配置管理：[CCMate](https://github.com/djyde/ccmate)
 * 笔记管理：[Obsidian](https://obsidian.md/)
-
+    * claudesidian 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。
 ## 自托管服务
 
 ## 订阅服务
