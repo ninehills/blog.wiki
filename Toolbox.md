@@ -16,3 +16,4 @@
 
 * Obisidian Sync: $48/year
 * MonoCloud 200G: ¥299/year
+* ChatGPT Pro: $20/month
