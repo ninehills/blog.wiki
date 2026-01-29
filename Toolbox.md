@@ -12,8 +12,12 @@
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。
     * [claudian](https://github.com/YishenTu/claudian)：Obsidian 的 Claude Code UI 插件，可以直接在Obsidian 页面中打开 Agent UI。
+
 ## 自托管服务
 
+* [Moltbot](https://github.com/moltbot/moltbot)：尝试ing
+    * Channel: Telegram
+    * 
 ## 订阅服务
 
 * Obisidian Sync: $48/year
