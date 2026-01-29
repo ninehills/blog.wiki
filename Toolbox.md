@@ -7,6 +7,7 @@
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code
     * 配置管理：[CCMate](https://github.com/djyde/ccmate)
+    * 个人Skills 仓库：<https://github.com/ninehills/skills>
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。
     * [claudian](https://github.com/YishenTu/claudian)：Obsidian 的 Claude Code UI 插件，可以直接在Obsidian 页面中打开 Agent UI。
