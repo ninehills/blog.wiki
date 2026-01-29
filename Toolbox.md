@@ -7,17 +7,21 @@
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code
     * 配置管理：[CCMate](https://github.com/djyde/ccmate)
+    * 单仓库多会话 + UI：Conductor
     * 个人Skills 仓库：<https://github.com/ninehills/skills>
     * Trace 记录：<https://www.opensync.dev/>  【非必需，仅用于记录交互历史】
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。
     * [claudian](https://github.com/YishenTu/claudian)：Obsidian 的 Claude Code UI 插件，可以直接在Obsidian 页面中打开 Agent UI。【目前开启后 Obsidian 会变的很卡，先关闭】
+* IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
+* 文献管理：Zotero
+* Markdown Editor: Typora
 
 ## 自托管服务
 
 * [Moltbot](https://github.com/moltbot/moltbot)：尝试ing
     * Channel: Telegram
-    * 
+
 ## 订阅服务
 
 * Obisidian Sync: $48/year
