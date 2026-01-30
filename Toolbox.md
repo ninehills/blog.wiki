@@ -22,10 +22,8 @@
 
 ## 自托管服务
 
-* [Moltbot](https://github.com/moltbot/moltbot)：尝试ing
-    * Channel: Telegram
-    * Skills:
-        * gog: 命令行控制 Google 账户（Gmail 等）
+* [Moltbot](https://github.com/moltbot/moltbot)：比较不错的工作流
+    * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）。
 * [Karakeep](https://github.com/karakeep-app/karakeep): 托管的 Reading list + bookmark 应用，LLM 生成 tags，好用多用。
 
 ## 订阅服务
