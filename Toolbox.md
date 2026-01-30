@@ -18,6 +18,7 @@
 * 文献管理：Zotero
 * Markdown 编辑器: Typora 
 * 虚拟局域网：Tailscale
+* Clash 客户端：[ClashMac](https://github.com/666OS/ClashMac)
 
 ## 自托管服务
 
