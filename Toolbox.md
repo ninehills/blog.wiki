@@ -17,7 +17,7 @@
 * IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
 * 文献管理：Zotero
 * Markdown 编辑器: Typora 
-* 虚拟局域网：Tailscale
+* 虚拟局域网：Tailscale 使用 [yangchuansheng/ip_derper](https://github.com/yangchuansheng/ip_derper) 实现国内免备案 Derper 服务。
 * Clash 客户端：[ClashMac](https://github.com/666OS/ClashMac)
 
 ## 自托管服务
