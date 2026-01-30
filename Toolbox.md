@@ -23,7 +23,8 @@
 ## 自托管服务
 
 * [openclaw](https://github.com/openclaw/openclaw)：比较不错的工作流
-    * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）。
+    * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）
+    * 结合 stock_analysis skill 进行股票分析
 * [Karakeep](https://github.com/karakeep-app/karakeep): 托管的 Reading list + bookmark 应用，LLM 生成 tags，好用多用。
 
 ## 订阅服务
