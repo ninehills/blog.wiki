@@ -25,6 +25,7 @@
 * [openclaw](https://github.com/openclaw/openclaw)：比较不错的工作流
     * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）
     * 结合 stock_analysis skill 进行每小时股票分析和投资建议
+    * 在Heartbeat 中查看推文、检索、回顾记忆，然后编写日记并发布到 github pages。
 * [Karakeep](https://github.com/karakeep-app/karakeep): 托管的 Reading list + bookmark 应用，LLM 生成 tags，好用多用。
 
 ## 订阅服务
