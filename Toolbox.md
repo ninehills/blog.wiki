@@ -24,7 +24,7 @@
 
 * [openclaw](https://github.com/openclaw/openclaw)：比较不错的工作流
     * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）
-    * 结合 stock_analysis skill 进行股票分析
+    * 结合 stock_analysis skill 进行每小时股票分析和投资建议
 * [Karakeep](https://github.com/karakeep-app/karakeep): 托管的 Reading list + bookmark 应用，LLM 生成 tags，好用多用。
 
 ## 订阅服务
@@ -33,3 +33,4 @@
 * MonoCloud 200G: ¥299/year
 * ChatGPT Plus: $20/month
 * Office 365 Home: ¥498/year
+* 微信读书：¥19/month
