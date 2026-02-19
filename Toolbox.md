@@ -36,3 +36,4 @@
 * ChatGPT Plus: $20/month
 * Office 365 Home: ¥498/year
 * 微信读书：¥19/month
+* iCloud 2T: ¥68/month
