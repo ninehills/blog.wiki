@@ -39,3 +39,4 @@
 * 微信读书：¥19/month
 * iCloud 2T: ¥68/month
 * 爱奇艺星钻：¥240/year（PDD）
+* ClawCloud：$8/month
