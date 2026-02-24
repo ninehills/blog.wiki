@@ -17,6 +17,7 @@
     * [claudian](https://github.com/YishenTu/claudian)：Obsidian 的 Claude Code UI 插件，可以直接在Obsidian 页面中打开 Agent UI。【目前开启后 Obsidian 会变的很卡，先关闭】
 * IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
 * 文献管理：Zotero
+    * 同步使用 WebDAV（用 alist 挂载 OneDrive 来做 webdav 后端）
 * Markdown 编辑器: Typora 
 * 虚拟局域网：Tailscale 使用 [yangchuansheng/ip_derper](https://github.com/yangchuansheng/ip_derper) 实现国内免备案 Derper 服务。
 * Clash 客户端：[ClashMac](https://github.com/666OS/ClashMac)
