@@ -35,6 +35,7 @@
 * Obisidian Sync: $48/year
 * MonoCloud 200G: ¥299/year
 * ChatGPT Plus: $20/month
-* Office 365 Home: ¥498/year
+* Office 365 Home: ¥300/year（PDD）
 * 微信读书：¥19/month
 * iCloud 2T: ¥68/month
+* 爱奇艺星钻：¥240/year（PDD）
