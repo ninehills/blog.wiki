@@ -5,17 +5,14 @@
 * macOS 容器管理（替代 Docker Desktop）：[OrbStack](https://orbstack.dev/)
 * macOS 鼠标平滑和滚动设置：[Mos](https://github.com/Caldis/Mos)
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
-* Claude Code
+* Claude Code / Codex 等
     * 配置管理：[CCMate](https://github.com/djyde/ccmate)
     * 单仓库多会话 + UI：[Conductor](https://conductor.build/)
-    * 个人Skills 仓库：<https://github.com/ninehills/skills>
-    * Trace 记录：<https://www.opensync.dev/>  【非必需，仅用于记录交互历史】
+    * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
     * 配额显示：[CodexBar](https://codexbar.app/) 支持各家 AI 会员的用量显示。
-    * Statusline: <https://github.com/kamranahmedse/claude-statusline>
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。可参考。
-    * [claudian](https://github.com/YishenTu/claudian)：Obsidian 的 Claude Code UI 插件，可以直接在Obsidian 页面中打开 Agent UI。【目前开启后 Obsidian 会变的很卡，先关闭】
 * IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
 * 文献管理：Zotero
     * 同步使用 WebDAV（用 alist 挂载 OneDrive 来做 webdav 后端）
