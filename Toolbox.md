@@ -7,10 +7,11 @@
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code / Codex 等
     * 配置管理：[CCMate](https://github.com/djyde/ccmate)
-    * 单仓库多会话 + UI：[Conductor](https://conductor.build/)
+    * 单仓库多会话 + UI：[Conductor](https://conductor.build/)， 或者 Cline Kanban
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
     * 配额显示：[CodexBar](https://codexbar.app/) 支持各家 AI 会员的用量显示。
+    * tmux 多agent管理：[ShawnPana/smux](https://github.com/ShawnPana/smux)
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。可参考。
 * IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
@@ -19,6 +20,7 @@
 * Markdown 编辑器: Typora 
 * 虚拟局域网：Tailscale 使用 [yangchuansheng/ip_derper](https://github.com/yangchuansheng/ip_derper) 实现国内免备案 Derper 服务。
 * Clash 客户端：[ClashMac](https://github.com/666OS/ClashMac)
+* 终端：[Ghostty](https://ghostty.org/)
 
 ## 自托管服务
 
