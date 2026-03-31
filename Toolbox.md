@@ -6,7 +6,7 @@
 * macOS 鼠标平滑和滚动设置：[Mos](https://github.com/Caldis/Mos)
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code / Codex 等
-    * 配置管理：[CCMate](https://github.com/djyde/ccmate)
+    * 配置管理：[CCMate](https://github.com/djyde/ccmate) 或 [CC Switch](https://github.com/farion1231/cc-switch/)，后者功能跟丰富但是审美上不喜欢。
     * 单仓库多会话 + UI：[Conductor](https://conductor.build/)， 或者 Cline Kanban
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
