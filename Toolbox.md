@@ -21,6 +21,7 @@
 * 虚拟局域网：Tailscale 使用 [yangchuansheng/ip_derper](https://github.com/yangchuansheng/ip_derper) 实现国内免备案 Derper 服务。
 * Clash 客户端：[ClashMac](https://github.com/666OS/ClashMac)
 * 终端：[Ghostty](https://ghostty.org/)
+    * fix terminfo issue: <https://ghostty.org/docs/help/terminfo#ssh>
 
 ## 自托管服务
 
