@@ -12,6 +12,9 @@
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
     * 配额显示：[CodexBar](https://codexbar.app/) 支持各家 AI 会员的用量显示。
     * tmux 多agent管理：[ShawnPana/smux](https://github.com/ShawnPana/smux)
+* Agent Desktop 应用
+    * Codex Desktop（不支持 x86 mac）
+    * [cmux](https://github.com/manaflow-ai/cmux)：有工作区管理，以终端为准。
 * 笔记管理：[Obsidian](https://obsidian.md/)
     * [claudesidian](https://github.com/heyitsnoah/claudesidian) : 结合 Claude Code + Obsidian，核心是有完整的 PKM 流程。这个项目本质是 Vault Template，不是插件。可参考。
 * IDE: Trae 免费版，送的代码补全足够，而且 Trae 比 VSCode 要漂亮很多。
