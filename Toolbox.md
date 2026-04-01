@@ -7,7 +7,7 @@
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code / Codex 等
     * 配置管理：[CC Switch](https://github.com/farion1231/cc-switch/)，支持WebDav 同步
-    * 单仓库多会话 + UI：[Conductor](https://conductor.build/)， 或者 Cline Kanban
+    * 单仓库多会话 + UI：[Conductor](https://conductor.build/)，[Superset](https://superset.sh/) 或者 Cline Kanban
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
     * 配额显示：[CodexBar](https://codexbar.app/) 支持各家 AI 会员的用量显示。
