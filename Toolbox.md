@@ -6,7 +6,7 @@
 * macOS 鼠标平滑和滚动设置：[Mos](https://github.com/Caldis/Mos)
 * 文件分布式同步：[Resilio Sync](https://www.resilio.com/sync/)
 * Claude Code / Codex 等
-    * 配置管理：[CC Switch](https://github.com/farion1231/cc-switch/)
+    * 配置管理：[CC Switch](https://github.com/farion1231/cc-switch/)，支持WebDav 同步
     * 单仓库多会话 + UI：[Conductor](https://conductor.build/)， 或者 Cline Kanban
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Happy Coder](https://happy.engineering/) 最近不更新导致部分消息格式不兼容
@@ -28,11 +28,10 @@
 
 ## 自托管服务
 
-* [openclaw](https://github.com/openclaw/openclaw)：比较不错的工作流
-    * 每日检查收件箱，发送邮件简报。然后进行邮件处理（回复、归档等）
-    * 结合 stock_analysis skill 进行每小时股票分析和投资建议
-    * 在Heartbeat 中查看推文、检索、回顾记忆，然后编写日记并发布到 github pages。
+* [hermes-agent](https://github.com/nousresearch/hermes-agent)：比 OpenClaw 稳定一点，但是区别不大
 * [Karakeep](https://github.com/karakeep-app/karakeep): 托管的 Reading list + bookmark 应用，LLM 生成 tags，好用多用。
+* [alist](https://github.com/AlistGo/alist)：WebDAV服务，后端我选的 OneDrive，用来做 Zotero等的同步。
+
 
 ## 订阅服务
 
