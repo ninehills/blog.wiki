@@ -11,6 +11,11 @@
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Paseo](https://paseo.sh/) 、[Moshi](https://getmoshi.app/)（其实是终端模拟器，但是特别为 Coding Agent 优化，好用）
     * tmux 多agent管理：[ShawnPana/smux](https://github.com/ShawnPana/smux)
+* Pi Coding Agent：我的新爱
+    * Packages: https://shittycodingagent.ai/packages
+        * [pi-mcp-adapter](https://www.npmjs.com/package/pi-mcp-adapter): 让 pi 支持 mcp server
+        * [pi-web-access](https://www.npmjs.com/package/pi-web-access)：让pi使用 exa 等搜索接口
+        * [pi-btw](https://www.npmjs.com/package/pi-btw): 支持 /btw
 * Agent Desktop 应用
     * Codex Desktop（不支持 x86 mac）
     * [cmux](https://github.com/manaflow-ai/cmux)：工作区管理，以终端为主。
