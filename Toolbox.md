@@ -16,6 +16,12 @@
         * [pi-mcp-adapter](https://www.npmjs.com/package/pi-mcp-adapter): 让 pi 支持 mcp server
         * [pi-web-access](https://www.npmjs.com/package/pi-web-access)：让pi使用 exa 等搜索接口
         * [pi-btw](https://www.npmjs.com/package/pi-btw): 支持 /btw
+    * SubAgent：https://github.com/ninehills/pi-interactive-subagents
+        * 安装后让pi执行：`将 ~/.pi/agent/git/github.com/HazAT/pi-interactive-subagents/agents cp到 ~/.pi/agent/agents，并将模型使用sed命令统一修改为 kimi-coding/k2p5` （模型使用你的模型）
+        * export PI_SUBAGENT_MUX=cmux|tmux|zellij|wezterm （选择你的环境）
+        * 测试：/subagent worker echo helloworld
+        * 使用 /subagent_lists 查看目前的subagent
+
 * Agent Desktop 应用
     * Codex Desktop（不支持 x86 mac）
     * [cmux](https://github.com/manaflow-ai/cmux)：工作区管理，以终端为主。
