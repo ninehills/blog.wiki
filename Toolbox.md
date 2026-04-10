@@ -11,6 +11,7 @@
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
     * iOS 远程控制：[Paseo](https://paseo.sh/) 、[Moshi](https://getmoshi.app/)（其实是终端模拟器，但是特别为 Coding Agent 优化，好用）
     * tmux 多agent管理：[ShawnPana/smux](https://github.com/ShawnPana/smux)
+    * 跨节点跨Agent的卡片式记忆系统：[memex](https://github.com/iamtouchskyer/memex)
 * Pi Coding Agent：我的新爱
     * Packages: https://shittycodingagent.ai/packages
         * [pi-mcp-adapter](https://www.npmjs.com/package/pi-mcp-adapter): 让 pi 支持 mcp server
