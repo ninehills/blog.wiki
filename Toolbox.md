@@ -9,7 +9,7 @@
     * 配置管理：[CC Switch](https://github.com/farion1231/cc-switch/)，支持WebDav 同步
     * 单仓库多会话 + UI：[Conductor](https://conductor.build/)，[Superset](https://superset.sh/) 或者 Cline Kanban
     * Skills 管理：[Skills Manager](https://github.com/xingkongliang/skills-manager/)
-    * iOS 远程控制：[Happy Coder](https://happy.engineering/) （注意不要安装到旧版CLI）、[Moshi](https://getmoshi.app/)（其实是终端模拟器，但是特别为 Coding Agent 优化，好用）
+    * iOS 远程控制：[Paseo](https://paseo.sh/) 、[Moshi](https://getmoshi.app/)（其实是终端模拟器，但是特别为 Coding Agent 优化，好用）
     * tmux 多agent管理：[ShawnPana/smux](https://github.com/ShawnPana/smux)
 * Agent Desktop 应用
     * Codex Desktop（不支持 x86 mac）
