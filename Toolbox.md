@@ -16,6 +16,7 @@
         * [pi-mcp-adapter](https://www.npmjs.com/package/pi-mcp-adapter): 让 pi 支持 mcp server
         * [pi-web-access](https://www.npmjs.com/package/pi-web-access)：让pi使用 exa 等搜索接口
         * [pi-btw](https://www.npmjs.com/package/pi-btw): 支持 /btw
+        * [pi-tool-display](https://www.npmjs.com/package/pi-tool-display)：更优雅的Tool 结果展示
     * SubAgent：https://github.com/ninehills/pi-interactive-subagents
         * 安装后让pi执行：`将 ~/.pi/agent/git/github.com/HazAT/pi-interactive-subagents/agents cp到 ~/.pi/agent/agents，并将模型使用sed命令统一修改为 kimi-coding/k2p5` （模型使用你的模型）
         * export PI_SUBAGENT_MUX=cmux|tmux|zellij|wezterm （选择你的环境）
