@@ -51,6 +51,7 @@
 * MonoCloud 200G: ¥299/year
 * ChatGPT Plus: $20/month （性价比比较高）
 * Claude Pro: $20/month（容量太少，但是 Opus 太强）
+* Copilot Pro+: $39/month（有 Opus/GPT，用量较大）
 * Office 365 Home: ¥300/year（PDD）
 * 微信读书：¥19/month
 * iCloud 2T: ¥68/month
