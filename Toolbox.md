@@ -20,6 +20,7 @@
         * [npm:pi-tool-display](https://www.npmjs.com/package/pi-tool-display)：更优雅的Tool 结果展示
         * [npm:pi-rtk-optimizer](https://www.npmjs.com/package/pi-rtk-optimizer)：使用 RTK 节约 bash 工具的 tokens 数量。（需要安装RTK）
         * [npm:@markrenn/pi-sub-bar](https://www.npmjs.com/package/@marckrenn/pi-sub-bar)：显示各个服务商的 Quota Usage
+        * [npm:pi-multi-pass](https://www.npmjs.com/package/pi-multi-pass)：支持服务商多账号轮转，比如白嫖多个 Codex 免费账号。暂时用不上。
     * SubAgent：https://github.com/ninehills/pi-interactive-subagents
         * 安装后让pi执行：`将 ~/.pi/agent/git/github.com/HazAT/pi-interactive-subagents/agents cp到 ~/.pi/agent/agents，并将模型使用sed命令统一修改为 kimi-coding/k2p5` （模型使用你的模型）
         * export PI_SUBAGENT_MUX=cmux|tmux|zellij|wezterm （选择你的环境）
