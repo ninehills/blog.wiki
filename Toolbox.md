@@ -25,7 +25,7 @@
         * [npm:pi-multi-pass](https://www.npmjs.com/package/pi-multi-pass)：支持服务商多账号轮转，比如白嫖多个 Codex 免费账号。暂时用不上。
     * SubAgent：https://github.com/ninehills/pi-interactive-subagents (修正了少量问题）
         * 安装后让pi执行：`将 ~/.pi/agent/git/github.com/HazAT/pi-interactive-subagents/agents cp到 ~/.pi/agent/agents，并将模型使用sed命令统一修改为 kimi-coding/k2p5，去掉worker.md 的thinking: minimal` （模型使用你的模型）
-        * export PI_SUBAGENT_MUX=cmux|tmux|zellij|wezterm （选择你的环境）
+        * export PI_SUBAGENT_MUX=cmux|tmux|zellij|wezterm （选择你的环境，cmux 最简单）
         * 测试：/subagent worker echo helloworld
         * 使用 /subagent_lists 查看目前的subagent
 
